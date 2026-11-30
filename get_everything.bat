@@ -55,6 +55,7 @@ if exist "LIB_TTRPG\.git" (echo update  LIB_TTRPG& git -C "LIB_TTRPG" pull -q --
 if exist "LIB_UNICODE\.git" (echo update  LIB_UNICODE& git -C "LIB_UNICODE" pull -q --ff-only) else (echo get     LIB_UNICODE& git clone -q https://github.com/OXTBox/LIB_UNICODE.git)
 if exist "LIB_UPBGE\.git" (echo update  LIB_UPBGE& git -C "LIB_UPBGE" pull -q --ff-only) else (echo get     LIB_UPBGE& git clone -q https://github.com/OXTBox/LIB_UPBGE.git)
 if exist "LIB_USERS\.git" (echo update  LIB_USERS& git -C "LIB_USERS" pull -q --ff-only) else (echo get     LIB_USERS& git clone -q https://github.com/OXTBox/LIB_USERS.git)
+if exist "LIB_VectorMap\.git" (echo update  LIB_VectorMap& git -C "LIB_VectorMap" pull -q --ff-only) else (echo get     LIB_VectorMap& git clone -q https://github.com/OXTBox/LIB_VectorMap.git)
 if exist "LIB_XTJSON\.git" (echo update  LIB_XTJSON& git -C "LIB_XTJSON" pull -q --ff-only) else (echo get     LIB_XTJSON& git clone -q https://github.com/OXTBox/LIB_XTJSON.git)
 if exist "PROMPT_GLAZE\.git" (echo update  PROMPT_GLAZE& git -C "PROMPT_GLAZE" pull -q --ff-only) else (echo get     PROMPT_GLAZE& git clone -q https://github.com/OXTBox/PROMPT_GLAZE.git)
 if exist "Vibecode3D\.git" (echo update  Vibecode3D& git -C "Vibecode3D" pull -q --ff-only) else (echo get     Vibecode3D& git clone -q https://github.com/OXTBox/Vibecode3D.git)
