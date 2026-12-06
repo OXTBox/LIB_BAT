@@ -54,6 +54,12 @@ These point at a folder that may not exist any more; fix the path before using t
 | `play_python_export.bat` | Windows (double-click): plays a Vibecode3D game exported as a Python program (`xtalk_py/tools/export_py.py GAME` writes `xtalk_py/exports/GAME`); `play_python_export.bat Antack` plays another export (default uDead_CullTest). Its log: `exports/GAME/play.log`. |
 | `gif_log.bat` / `gif_log.sh` | Records a GIF Log (LIB_GIF): the games and raylib examples a settings file in `LIB_GIF/settings` names, played hidden in the Python engine, one GIF each, with a page (`LIB_GIF/GIF_LOGS/GIF_LOG_<date>-NNNN/index.html`). `gif_log.bat check_small` = the 7-item check (logs GIF_CHECK_...); no name = `giant_gallery` (all 294: about half an hour at 2-3 at a time); `--new` = always a new log (otherwise an unfinished log with the same settings carries on). Needs ffmpeg.exe on the Windows PATH. |
 
+## Posts (6 Dec 2026)
+
+| Script | Use |
+|---|---|
+| `forum_post.py` | A push is also a post. `changes` lists every change not on GitHub yet, in all projects (what the post must cover); `list` shows which posts went where; `preview FILE [FORUM]` shows one without sending; `post FILE [FORUM]` copies it from `LIB_PUBLIC/posts` to the forum, once, and writes it down in `LIB_PUBLIC/posts/POSTED.tsv`. FORUM: the project's own when it has one (`raylib-xtalk`), else leave it out (the OXTBox forum). Push the post file first. Needs `gh`, logged in. |
+
 ## Licence
 
 MIT (see `LICENSE`), Copyright (c) 2026 xAction.
