@@ -20,7 +20,6 @@ if exist "LIB_EDITOR\.git" (echo update  LIB_EDITOR& git -C "LIB_EDITOR" pull -q
 if exist "LIB_EMITTERS\.git" (echo update  LIB_EMITTERS& git -C "LIB_EMITTERS" pull -q --ff-only) else (echo get     LIB_EMITTERS& git clone -q https://github.com/OXTBox/LIB_EMITTERS.git)
 if exist "LIB_GAD\.git" (echo update  LIB_GAD& git -C "LIB_GAD" pull -q --ff-only) else (echo get     LIB_GAD& git clone -q https://github.com/OXTBox/LIB_GAD.git)
 if exist "LIB_GAMES\.git" (echo update  LIB_GAMES& git -C "LIB_GAMES" pull -q --ff-only) else (echo get     LIB_GAMES& git clone -q https://github.com/OXTBox/LIB_GAMES.git)
-if exist "LIB_GENERICA\.git" (echo update  LIB_GENERICA& git -C "LIB_GENERICA" pull -q --ff-only) else (echo get     LIB_GENERICA& git clone -q https://github.com/OXTBox/LIB_GENERICA.git)
 if exist "LIB_GLOBALS\.git" (echo update  LIB_GLOBALS& git -C "LIB_GLOBALS" pull -q --ff-only) else (echo get     LIB_GLOBALS& git clone -q https://github.com/OXTBox/LIB_GLOBALS.git)
 if exist "LIB_GUI\.git" (echo update  LIB_GUI& git -C "LIB_GUI" pull -q --ff-only) else (echo get     LIB_GUI& git clone -q https://github.com/OXTBox/LIB_GUI.git)
 if exist "LIB_HOWTO\.git" (echo update  LIB_HOWTO& git -C "LIB_HOWTO" pull -q --ff-only) else (echo get     LIB_HOWTO& git clone -q https://github.com/OXTBox/LIB_HOWTO.git)
