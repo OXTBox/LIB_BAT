@@ -1,0 +1,4 @@
+# path	date	ok or broken	words   (read by make_terminal_catalog.py)
+LIB_BAT/get_everything.bat	23 Dec	ok	Windows, fresh folder
+LIB_MCP/tools/lcmcp	23 Dec	broken	from a Git for Windows download; from WSL it starts
+LIB_ARRAY/get_everything.sh	23 Dec	ok	WSL, fresh folder and again as an update

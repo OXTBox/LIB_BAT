@@ -43,7 +43,8 @@ These point at a folder that may not exist any more; fix the path before using t
 |---|---|
 | `desk_shortcut.sh` | `./desk_shortcut.sh "Tests 19 Nov night" "1 Vector Toss" <wsl path>` - a Windows shortcut in a Desktop folder pointing into WSL (how Claude leaves things to try while the owner is away). |
 | `save_session_log.sh` | `./save_session_log.sh <session id> "title"` - copies a Claude session's transcript into `~/projects/logs` (raw `.jsonl` + plain `.txt` of the words only). |
-| `get_everything.bat` | Windows (double-click): gets every OXTBox project into a `projects` folder next to it; run again to update them all. Needs Git for Windows. |
+| `get_everything.bat` | Windows (double-click): gets the 57 OXTBox projects we ship into a `projects` folder next to it; run again to update them all. Needs Git for Windows. LIB_GIF comes without its recorded gallery; LIB_CITY and LIB_SCRIPTBLOCKS are left out (owner, 23 Dec). The same list for WSL and Linux: `LIB_ARRAY/get_everything.sh`; change both. |
+| `make_terminal_catalog.py` | `python3 -I make_terminal_catalog.py` writes `TERMINAL_SCRIPTS.md`: every shell and batch script in all projects, what it does, what is wrong with it; test results are kept in `terminal_tests.tsv`. |
 | `kill_explorer_exes.bat` | Windows (double-click): closes every explorer.exe and starts one fresh (for when 20-odd stray Explorers pile up). The desktop and taskbar blink while it restarts. |
 
 ## Play tests (23 Nov 2026)
