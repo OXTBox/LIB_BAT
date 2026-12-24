@@ -11,6 +11,7 @@ echo   3  Project Map
 echo   4  Priority Tube
 echo   5  Comfy Games
 echo   6  BitEditor (about 5 seconds to open)
+echo   7  Face Studio
 echo   8  Energy Editor
 echo.
 set /p n=Which one (Enter: stop)? 
@@ -23,6 +24,7 @@ if "%n%"=="3" set k=project_map
 if "%n%"=="4" set k=priority_tube
 if "%n%"=="5" set k=comfy_games
 if "%n%"=="6" set k=bit_editor
+if "%n%"=="7" set k=face_studio
 if "%n%"=="8" set k=energy_editor
 if "%k%"=="" goto again
 wsl.exe -d Ubuntu -e sh -c "exec ~/projects/xtalk_py/tools/open_app.sh %k%"
